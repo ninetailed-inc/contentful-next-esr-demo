@@ -37,7 +37,7 @@
     "contentful-typescript-codegen": "3.2.3",
     "dotenv": "16.0.1",
     "final-form": "^4.20.7",
-    "js-cookie": "^3.0.1",
+    "js-cookie": "^3.0.7",
     "lodash": "4.17.21",
     "next": "12.1.6",
     "next-seo": "5.3.0",
